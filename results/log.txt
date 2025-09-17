@@ -1,0 +1,2061 @@
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-21 12:24:05
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 85.72 seconds
+Feature shape: (21005, 23)
+
+=== Training anomaly detection model ===
+Training Isolation Forest model...
+
+=== Training Set Evaluation ===
+Accuracy: 0.4023
+Precision: 0.3107
+Recall: 0.3107
+F1 Score: 0.3107
+Confusion Matrix:
+[[4496 5022]
+ [5022 2264]]
+ROC AUC: 0.3837
+PR AUC: 0.4044
+
+=== Test Set Evaluation ===
+Accuracy: 0.4056
+Precision: 0.3153
+Recall: 0.3169
+F1 Score: 0.3161
+Confusion Matrix:
+[[1127 1253]
+ [1244  577]]
+ROC AUC: 0.3880
+PR AUC: 0.4102
+
+=== Creating visualizations ===
+All visualizations saved to 'figures/' directory
+Model and scaler saved to 'results/' directory
+
+Total execution time: 176.23 seconds (2.94 minutes)
+=== Pipeline completed successfully ===
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-21 16:37:07
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 92.36 seconds
+Feature shape: (21005, 23)
+
+=== Training anomaly detection model ===
+Training AutoEncoder model...
+
+=== Training Set Evaluation ===
+Accuracy: 0.5905
+Precision: 0.6490
+Recall: 0.1208
+F1 Score: 0.2037
+Confusion Matrix:
+[[9042  476]
+ [6406  880]]
+ROC AUC: 0.5708
+PR AUC: 0.5261
+
+=== Test Set Evaluation ===
+Accuracy: 0.5865
+Precision: 0.6154
+Recall: 0.1230
+F1 Score: 0.2050
+Confusion Matrix:
+[[2240  140]
+ [1597  224]]
+ROC AUC: 0.5873
+PR AUC: 0.5370
+
+=== Creating visualizations ===
+All visualizations saved to 'figures/' directory
+AutoEncoder model and scaler saved to 'results/' directory
+
+Total execution time: 193.57 seconds (3.23 minutes)
+=== Pipeline completed successfully ===
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-21 16:55:53
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 87.54 seconds
+Feature shape: (21005, 23)
+
+=== Training anomaly detection model ===
+Training AutoEncoder model...
+
+=== Training Set Evaluation ===
+Accuracy: 0.4347
+Precision: 0.4341
+Recall: 0.9999
+F1 Score: 0.6053
+Confusion Matrix:
+[[  20 9498]
+ [   1 7285]]
+ROC AUC: 0.5601
+PR AUC: 0.5286
+
+=== Test Set Evaluation ===
+Accuracy: 0.4351
+Precision: 0.4342
+Recall: 1.0000
+F1 Score: 0.6055
+Confusion Matrix:
+[[   7 2373]
+ [   0 1821]]
+ROC AUC: 0.5673
+PR AUC: 0.5332
+
+=== Creating visualizations ===
+All visualizations saved to 'figures/' directory
+AutoEncoder model and scaler saved to 'results/' directory
+
+Total execution time: 200.82 seconds (3.35 minutes)
+=== Pipeline completed successfully ===
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-21 17:06:16
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 85.70 seconds
+Feature shape: (21005, 23)
+
+=== Training anomaly detection model ===
+Training AutoEncoder model...
+
+=== Training Set Evaluation ===
+Accuracy: 0.5868
+Precision: 0.6321
+Recall: 0.1123
+F1 Score: 0.1907
+Confusion Matrix:
+[[9042  476]
+ [6468  818]]
+ROC AUC: 0.5674
+PR AUC: 0.5178
+
+=== Test Set Evaluation ===
+Accuracy: 0.5844
+Precision: 0.6087
+Recall: 0.1153
+F1 Score: 0.1939
+Confusion Matrix:
+[[2245  135]
+ [1611  210]]
+ROC AUC: 0.5792
+PR AUC: 0.5242
+
+=== Creating visualizations ===
+All visualizations saved to 'figures/' directory
+AutoEncoder model and scaler saved to 'results/' directory
+
+Total execution time: 171.70 seconds (2.86 minutes)
+=== Pipeline completed successfully ===
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-22 19:37:34
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 86.42 seconds
+Feature shape: (21005, 23)
+
+=== Training anomaly detection model ===
+Training AutoEncoder model...
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-25 17:25:33
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 90.51 seconds
+Feature shape: (21005, 23)
+
+=== Training anomaly detection model ===
+Training AutoEncoder model...
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-25 17:29:32
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 93.14 seconds
+Feature shape: (21005, 23)
+
+=== Training anomaly detection model ===
+Training AutoEncoder model...
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-25 17:33:28
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 92.76 seconds
+Feature shape: (21005, 23)
+
+=== Training anomaly detection model ===
+Training AutoEncoder model...
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-25 17:37:24
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 90.67 seconds
+Feature shape: (21005, 23)
+
+=== Training anomaly detection model ===
+Training AutoEncoder model...
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-25 17:41:20
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 91.33 seconds
+Feature shape: (21005, 23)
+
+=== Training anomaly detection model ===
+Training AutoEncoder model...
+
+=== Training Set Evaluation ===
+Accuracy: 0.5599
+Precision: 0.4696
+Recall: 0.1157
+F1 Score: 0.1857
+Confusion Matrix:
+[[8566  952]
+ [6443  843]]
+ROC AUC: 0.5202
+PR AUC: 0.4691
+
+=== Test Set Evaluation ===
+Accuracy: 0.5568
+Precision: 0.4577
+Recall: 0.1219
+F1 Score: 0.1925
+Confusion Matrix:
+[[2117  263]
+ [1599  222]]
+ROC AUC: 0.5288
+PR AUC: 0.4768
+
+=== Creating visualizations ===
+All visualizations saved to 'figures/' directory
+AutoEncoder model and scaler saved to 'results/' directory
+
+Total execution time: 186.97 seconds (3.12 minutes)
+=== Pipeline completed successfully ===
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-25 17:47:16
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 94.38 seconds
+Feature shape: (21005, 23)
+
+=== Training anomaly detection model ===
+Training AutoEncoder model...
+
+=== Training Set Evaluation ===
+Accuracy: 0.5653
+Precision: 0.4950
+Recall: 0.1281
+F1 Score: 0.2035
+Confusion Matrix:
+[[8566  952]
+ [6353  933]]
+ROC AUC: 0.5791
+PR AUC: 0.5047
+
+=== Test Set Evaluation ===
+Accuracy: 0.5668
+Precision: 0.5010
+Recall: 0.1312
+F1 Score: 0.2080
+Confusion Matrix:
+[[2142  238]
+ [1582  239]]
+ROC AUC: 0.5757
+PR AUC: 0.5099
+
+=== Creating visualizations ===
+All visualizations saved to 'figures/' directory
+AutoEncoder model and scaler saved to 'results/' directory
+
+Total execution time: 193.14 seconds (3.22 minutes)
+=== Pipeline completed successfully ===
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-25 20:57:28
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 93.05 seconds
+Feature shape: (21005, 23)
+
+=== Training anomaly detection model ===
+Training AutoEncoder model...
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-25 21:01:44
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 91.49 seconds
+Feature shape: (21005, 23)
+
+=== Training anomaly detection model ===
+Training AutoEncoder model...
+
+=== Training Set Evaluation ===
+Accuracy: 0.5533
+Precision: 0.4347
+Recall: 0.1005
+F1 Score: 0.1632
+Confusion Matrix:
+[[8566  952]
+ [6554  732]]
+ROC AUC: 0.3647
+PR AUC: 0.3973
+
+=== Test Set Evaluation ===
+Accuracy: 0.5530
+Precision: 0.4339
+Recall: 0.1027
+F1 Score: 0.1661
+Confusion Matrix:
+[[2136  244]
+ [1634  187]]
+ROC AUC: 0.3664
+PR AUC: 0.4044
+
+=== Creating visualizations ===
+All visualizations saved to 'figures/' directory
+AutoEncoder model and scaler saved to 'results/' directory
+
+Total execution time: 194.09 seconds (3.23 minutes)
+=== Pipeline completed successfully ===
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-25 21:06:46
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 92.11 seconds
+Feature shape: (21005, 23)
+
+=== Training anomaly detection model ===
+Training AutoEncoder model...
+
+=== Training Set Evaluation ===
+Accuracy: 0.5789
+Precision: 0.5497
+Recall: 0.1595
+F1 Score: 0.2472
+Confusion Matrix:
+[[8566  952]
+ [6124 1162]]
+ROC AUC: 0.5900
+PR AUC: 0.5011
+
+=== Test Set Evaluation ===
+Accuracy: 0.5861
+Precision: 0.5795
+Recall: 0.1642
+F1 Score: 0.2559
+Confusion Matrix:
+[[2163  217]
+ [1522  299]]
+ROC AUC: 0.5984
+PR AUC: 0.5157
+
+=== Creating visualizations ===
+All visualizations saved to 'figures/' directory
+AutoEncoder model and scaler saved to 'results/' directory
+
+Total execution time: 191.94 seconds (3.20 minutes)
+=== Pipeline completed successfully ===
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-25 21:12:11
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 90.85 seconds
+Feature shape: (21005, 23)
+
+=== Training anomaly detection model ===
+Training AutoEncoder model...
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-25 21:16:12
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 93.23 seconds
+Feature shape: (21005, 23)
+
+=== Training anomaly detection model ===
+Training AutoEncoder model...
+
+=== Training Set Evaluation ===
+Accuracy: 0.5739
+Precision: 0.5308
+Recall: 0.1478
+F1 Score: 0.2312
+Confusion Matrix:
+[[8566  952]
+ [6209 1077]]
+ROC AUC: 0.5851
+PR AUC: 0.5188
+
+=== Test Set Evaluation ===
+Accuracy: 0.5739
+Precision: 0.5298
+Recall: 0.1516
+F1 Score: 0.2357
+Confusion Matrix:
+[[2135  245]
+ [1545  276]]
+ROC AUC: 0.5770
+PR AUC: 0.5202
+
+=== Creating visualizations ===
+All visualizations saved to 'figures/' directory
+AutoEncoder model and scaler saved to 'results/' directory
+
+Total execution time: 213.74 seconds (3.56 minutes)
+=== Pipeline completed successfully ===
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-25 21:22:55
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 91.68 seconds
+Feature shape: (21005, 23)
+
+=== Training anomaly detection model ===
+Training AutoEncoder model...
+
+=== Training Set Evaluation ===
+Accuracy: 0.5900
+Precision: 0.5863
+Recall: 0.1851
+F1 Score: 0.2814
+Confusion Matrix:
+[[8566  952]
+ [5937 1349]]
+ROC AUC: 0.5575
+PR AUC: 0.5134
+
+=== Test Set Evaluation ===
+Accuracy: 0.5875
+Precision: 0.5902
+Recall: 0.1582
+F1 Score: 0.2495
+Confusion Matrix:
+[[2180  200]
+ [1533  288]]
+ROC AUC: 0.5736
+PR AUC: 0.5228
+
+=== Creating visualizations ===
+All visualizations saved to 'figures/' directory
+AutoEncoder model and scaler saved to 'results/' directory
+
+Total execution time: 215.20 seconds (3.59 minutes)
+=== Pipeline completed successfully ===
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-25 21:28:23
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 106.00 seconds
+Feature shape: (21005, 23)
+
+=== Training anomaly detection model ===
+Training AutoEncoder model...
+
+=== Training Set Evaluation ===
+Accuracy: 0.5287
+Precision: 0.2510
+Recall: 0.0438
+F1 Score: 0.0746
+Confusion Matrix:
+[[8566  952]
+ [6967  319]]
+ROC AUC: 0.4471
+PR AUC: 0.3862
+
+=== Test Set Evaluation ===
+Accuracy: 0.5327
+Precision: 0.2848
+Recall: 0.0516
+F1 Score: 0.0874
+Confusion Matrix:
+[[2144  236]
+ [1727   94]]
+ROC AUC: 0.4534
+PR AUC: 0.3954
+
+=== Creating visualizations ===
+All visualizations saved to 'figures/' directory
+AutoEncoder model and scaler saved to 'results/' directory
+
+Total execution time: 237.15 seconds (3.95 minutes)
+=== Pipeline completed successfully ===
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-25 21:45:55
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 92.92 seconds
+Feature shape: (21005, 23)
+
+=== Training anomaly detection model ===
+Training AutoEncoder model...
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-25 21:49:53
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 92.97 seconds
+Feature shape: (21005, 23)
+
+=== Training anomaly detection model ===
+Training AutoEncoder model...
+
+=== Training Set Evaluation ===
+Accuracy: 0.5843
+Precision: 0.5681
+Recall: 0.1718
+F1 Score: 0.2639
+Confusion Matrix:
+[[8566  952]
+ [6034 1252]]
+ROC AUC: 0.6045
+PR AUC: 0.5434
+
+=== Test Set Evaluation ===
+Accuracy: 0.5844
+Precision: 0.5673
+Recall: 0.1735
+F1 Score: 0.2658
+Confusion Matrix:
+[[2139  241]
+ [1505  316]]
+ROC AUC: 0.6148
+PR AUC: 0.5501
+
+=== Creating visualizations ===
+All visualizations saved to 'figures/' directory
+AutoEncoder model and scaler saved to 'results/' directory
+
+Total execution time: 190.68 seconds (3.18 minutes)
+=== Pipeline completed successfully ===
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-25 21:55:56
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 93.08 seconds
+Feature shape: (21005, 23)
+
+=== Training anomaly detection model ===
+Training AutoEncoder model...
+
+=== Training Set Evaluation ===
+Accuracy: 0.5866
+Precision: 0.5758
+Recall: 0.1773
+F1 Score: 0.2711
+Confusion Matrix:
+[[8566  952]
+ [5994 1292]]
+ROC AUC: 0.6428
+PR AUC: 0.5650
+
+=== Test Set Evaluation ===
+Accuracy: 0.5872
+Precision: 0.5773
+Recall: 0.1785
+F1 Score: 0.2727
+Confusion Matrix:
+[[2142  238]
+ [1496  325]]
+ROC AUC: 0.6452
+PR AUC: 0.5678
+
+=== Creating visualizations ===
+All visualizations saved to 'figures/' directory
+AutoEncoder model and scaler saved to 'results/' directory
+
+Total execution time: 187.86 seconds (3.13 minutes)
+=== Pipeline completed successfully ===
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-25 22:00:39
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 93.47 seconds
+Feature shape: (21005, 23)
+
+=== Training anomaly detection model ===
+Training AutoEncoder model...
+
+=== Training Set Evaluation ===
+Accuracy: 0.5624
+Precision: 0.4878
+Recall: 0.1867
+F1 Score: 0.2700
+Confusion Matrix:
+[[8090 1428]
+ [5926 1360]]
+ROC AUC: 0.5627
+PR AUC: 0.5148
+
+=== Test Set Evaluation ===
+Accuracy: 0.5644
+Precision: 0.4936
+Recall: 0.1906
+F1 Score: 0.2750
+Confusion Matrix:
+[[2024  356]
+ [1474  347]]
+ROC AUC: 0.5693
+PR AUC: 0.5202
+
+=== Creating visualizations ===
+All visualizations saved to 'figures/' directory
+AutoEncoder model and scaler saved to 'results/' directory
+
+Total execution time: 195.68 seconds (3.26 minutes)
+=== Pipeline completed successfully ===
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-25 22:07:51
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 91.84 seconds
+Feature shape: (21005, 23)
+
+=== Training anomaly detection model ===
+Training Isolation Forest model...
+
+=== Training Set Evaluation ===
+Accuracy: 0.5538
+Precision: 0.4374
+Recall: 0.1016
+F1 Score: 0.1648
+Confusion Matrix:
+[[8566  952]
+ [6546  740]]
+ROC AUC: 0.3837
+PR AUC: 0.4044
+
+=== Test Set Evaluation ===
+Accuracy: 0.5520
+Precision: 0.4296
+Recall: 0.1021
+F1 Score: 0.1650
+Confusion Matrix:
+[[2133  247]
+ [1635  186]]
+ROC AUC: 0.3880
+PR AUC: 0.4102
+
+=== Creating visualizations ===
+All visualizations saved to 'figures/' directory
+Isolation Forest model and scaler saved to 'results/' directory
+
+Total execution time: 186.41 seconds (3.11 minutes)
+=== Pipeline completed successfully ===
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-25 22:13:34
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 92.54 seconds
+Feature shape: (21005, 23)
+
+=== Training anomaly detection model ===
+Training Isolation Forest model...
+Training One-Class SVM model...
+Model comparison - Isolation Forest Recall: 0.1016, One-Class SVM Recall: 0.1449
+Selecting One-Class SVM as the better model
+
+=== Training Set Evaluation ===
+Accuracy: 0.5726
+Precision: 0.5259
+Recall: 0.1449
+F1 Score: 0.2272
+Confusion Matrix:
+[[8566  952]
+ [6230 1056]]
+ROC AUC: 0.5731
+PR AUC: 0.5218
+
+=== Test Set Evaluation ===
+Accuracy: 0.5775
+Precision: 0.5451
+Recall: 0.1527
+F1 Score: 0.2385
+Confusion Matrix:
+[[2148  232]
+ [1543  278]]
+ROC AUC: 0.5682
+PR AUC: 0.5219
+
+=== Creating visualizations ===
+All visualizations saved to 'figures/' directory
+Oneclass Svm model and scaler saved to 'results/' directory
+
+Total execution time: 192.90 seconds (3.22 minutes)
+=== Pipeline completed successfully ===
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-25 22:18:48
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 109.53 seconds
+Feature shape: (21005, 35)
+
+=== Training anomaly detection model ===
+Training Isolation Forest model...
+Training One-Class SVM model...
+Model comparison - Isolation Forest Recall: 0.0970, One-Class SVM Recall: 0.1528
+Selecting One-Class SVM as the better model
+
+=== Training Set Evaluation ===
+Accuracy: 0.5760
+Precision: 0.5390
+Recall: 0.1528
+F1 Score: 0.2380
+Confusion Matrix:
+[[8566  952]
+ [6173 1113]]
+ROC AUC: 0.6050
+PR AUC: 0.5365
+
+=== Test Set Evaluation ===
+Accuracy: 0.5784
+Precision: 0.5484
+Recall: 0.1554
+F1 Score: 0.2422
+Confusion Matrix:
+[[2147  233]
+ [1538  283]]
+ROC AUC: 0.5999
+PR AUC: 0.5349
+
+=== Creating visualizations ===
+All visualizations saved to 'figures/' directory
+Oneclass Svm model and scaler saved to 'results/' directory
+
+Total execution time: 207.96 seconds (3.47 minutes)
+=== Pipeline completed successfully ===
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-25 22:25:42
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 109.01 seconds
+Feature shape: (21005, 35)
+
+=== Training anomaly detection model ===
+Training Isolation Forest model...
+Training One-Class SVM model...
+Training LSTM Autoencoder model...
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-25 22:29:53
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 107.96 seconds
+Feature shape: (21005, 35)
+
+=== Training anomaly detection model ===
+Training Isolation Forest model...
+Training One-Class SVM model...
+Training LSTM Autoencoder model...
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-25 22:34:10
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 107.48 seconds
+Feature shape: (21005, 35)
+
+=== Training anomaly detection model ===
+Training Isolation Forest model...
+Training One-Class SVM model...
+Training LSTM Autoencoder model...
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-27 22:21:16
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 118.05 seconds
+Feature shape: (21005, 35)
+
+=== Training anomaly detection model ===
+Training Isolation Forest model...
+Training One-Class SVM model...
+Training LSTM Autoencoder model...
+Model comparison - Isolation Forest Recall: 0.0970, One-Class SVM Recall: 0.1528, Autoencoder Recall: 0.1854
+Selecting Autoencoder as the better model
+
+=== Training Set Evaluation ===
+Accuracy: 0.5902
+Precision: 0.5866
+Recall: 0.1854
+F1 Score: 0.2818
+Confusion Matrix:
+[[8566  952]
+ [5935 1351]]
+ROC AUC: 0.6756
+PR AUC: 0.5654
+
+=== Test Set Evaluation ===
+Accuracy: 0.5865
+Precision: 0.5680
+Recall: 0.1928
+F1 Score: 0.2878
+Confusion Matrix:
+[[2113  267]
+ [1470  351]]
+ROC AUC: 0.6669
+PR AUC: 0.5555
+
+=== Creating visualizations ===
+All visualizations saved to 'figures/' directory
+Autoencoder model and scaler saved to 'results/' directory
+
+Total execution time: 239.71 seconds (4.00 minutes)
+=== Pipeline completed successfully ===
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-27 22:26:01
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 108.15 seconds
+Feature shape: (21005, 35)
+
+=== Training anomaly detection model ===
+Training Isolation Forest model...
+Training One-Class SVM model...
+Training LSTM Autoencoder model...
+Model comparison - Isolation Forest Recall: 0.0970, One-Class SVM Recall: 0.1528, Autoencoder Recall: 0.1491
+Selecting Ocsvm as the better model
+
+=== Training Set Evaluation ===
+Accuracy: 0.5760
+Precision: 0.5390
+Recall: 0.1528
+F1 Score: 0.2380
+Confusion Matrix:
+[[8566  952]
+ [6173 1113]]
+ROC AUC: 0.6050
+PR AUC: 0.5365
+
+=== Test Set Evaluation ===
+Accuracy: 0.5784
+Precision: 0.5484
+Recall: 0.1554
+F1 Score: 0.2422
+Confusion Matrix:
+[[2147  233]
+ [1538  283]]
+ROC AUC: 0.5999
+PR AUC: 0.5349
+
+=== Creating visualizations ===
+All visualizations saved to 'figures/' directory
+Oneclass Svm model and scaler saved to 'results/' directory
+
+Total execution time: 235.54 seconds (3.93 minutes)
+=== Pipeline completed successfully ===
+=== Railway Anomaly Detection Pipeline ===
+Started at: 2025-05-27 22:30:40
+
+=== Loading and analyzing data ===
+X shape: (21107, 34500)
+y shape: (21107,)
+Unique labels: [1.02986612e-03 4.02955003e-03 4.97017893e-03 8.20189274e-03
+ 1.18870728e-02 1.51515152e-02 4.43704936e-02 6.46464646e-02
+ 9.38967136e-02 1.08571429e-01 1.78321678e-01 2.01766620e-01
+ 2.63446762e-01 8.14547474e-01 1.09060023e+00 1.14702815e+00
+            nan]
+Label counts: [ 796 1074 1911 1448 1158 1002 1610  963  175  152 1609 2123  887 1614
+ 2606 1877  102]
+NaN values in X: 0
+NaN values in y: 102
+Removing 102 samples with NaN labels
+Converted to binary labels using threshold 0.1783216783216783
+Normal samples (0): 11898
+Anomaly samples (1): 9107
+
+=== Extracting features ===
+Processed 1000/21005 samples
+Processed 2000/21005 samples
+Processed 3000/21005 samples
+Processed 4000/21005 samples
+Processed 5000/21005 samples
+Processed 6000/21005 samples
+Processed 7000/21005 samples
+Processed 8000/21005 samples
+Processed 9000/21005 samples
+Processed 10000/21005 samples
+Processed 11000/21005 samples
+Processed 12000/21005 samples
+Processed 13000/21005 samples
+Processed 14000/21005 samples
+Processed 15000/21005 samples
+Processed 16000/21005 samples
+Processed 17000/21005 samples
+Processed 18000/21005 samples
+Processed 19000/21005 samples
+Processed 20000/21005 samples
+Processed 21000/21005 samples
+Feature extraction completed in 113.97 seconds
+Feature shape: (21005, 35)
+
+=== Training anomaly detection model ===
+Training Isolation Forest model...
+Training One-Class SVM model...
+Training LSTM Autoencoder model...
+Model comparison - Isolation Forest Recall: 0.0970, One-Class SVM Recall: 0.1528, Autoencoder Recall: 0.1935
+Selecting Autoencoder as the better model
+
+=== Training Set Evaluation ===
+Accuracy: 0.5937
+Precision: 0.5970
+Recall: 0.1935
+F1 Score: 0.2923
+Confusion Matrix:
+[[8566  952]
+ [5876 1410]]
+ROC AUC: 0.6836
+PR AUC: 0.5740
+
+=== Test Set Evaluation ===
+Accuracy: 0.5906
+Precision: 0.5788
+Recall: 0.2037
+F1 Score: 0.3014
+Confusion Matrix:
+[[2110  270]
+ [1450  371]]
+ROC AUC: 0.6741
+PR AUC: 0.5624
+
+=== Creating visualizations ===
+All visualizations saved to 'figures/' directory
+Autoencoder model and scaler saved to 'results/' directory
+
+Total execution time: 230.51 seconds (3.84 minutes)
+=== Pipeline completed successfully ===
